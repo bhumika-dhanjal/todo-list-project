@@ -4,8 +4,8 @@ import streamlit as st
 st.set_page_config(page_title="My To-Do List")
 
 st.title("My To-Do List")
-st.write("Manage your daily tasks!")
-
+# st.write("Manage your daily tasks!")
+st.write("Plan your day, one task at a time!")
 if "tasks" not in st.session_state:
     st.session_state.tasks = []
 
